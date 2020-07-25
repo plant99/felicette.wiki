@@ -17,6 +17,6 @@ _Please note that, the images shown are of lower resolution and lesser size than
 
 ![Vegetation Kanyakumari](https://i.imgur.com/v87acZa.jpg)
 
-### Unknown place
+### As pointed out by @huphtur, "Amsterdam" gives this result
 
 ![Unknown place](https://i.imgur.com/oeirc2Q.jpg)
