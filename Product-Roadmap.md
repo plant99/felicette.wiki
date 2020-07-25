@@ -1,5 +1,9 @@
 ## Following are a list of tasks to enhance `felicette`
 
+### Improve installation
+
+Using [PEP-518](https://www.python.org/dev/peps/pep-0518/#file-format) to install numpy as build-dependency before running setup.py
+
 ### Improve search experience
 
 Action Item: Right now, the options to search for a margin of cloud-cover, dates are hard-coded. These arguments have to be passed through CLI
