@@ -46,4 +46,4 @@ $ pip install numpy GDAL==<version-number>
 * The product roadmap is documented at https://github.com/plant99/felicette/wiki/Product-Roadmap
 * Active issues being worked on are tracked at https://github.com/plant99/felicette/projects/1
 
-Big thanks for considering to contribute to felicette.
+Humongous thanks, for considering to contribute to `felicette`!
