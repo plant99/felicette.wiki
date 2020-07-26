@@ -1,4 +1,18 @@
-## Following are a list of tasks to enhance `felicette`
+## Following are a list of tasks to improve `felicette`
+
+### Tests
+
+For beta release i.e 0.2.0, tests have to be written.
+
+### File/Data handlers
+
+To address issues [#9](https://github.com/plant99/felicette/issues/9) and [#4](https://github.com/plant99/felicette/issues/4), corrupted tiff files have to be identified by check-sums, re-triggering the download for this particular file.
+
+At present, felicette waits for a `RasterIOError`, cleans the data directory, and triggers download for all the bands.
+
+This also deletes non-corrupted data. Even if check-sums weren't used, an `except` statement should exist while processing bands 'individually' in `felicette/sat_processor.py`.
+
+To address issue [#7](https://github.com/plant99/felicette/issues/7), the current solution is to preview image every time. An ideal solution would be to scan data for the band which is downloading first, or 'preview image' for inconsistencies. If there are some, try with a different product-id in the list of images it gets from sat-search.
 
 ### Improve installation
 
