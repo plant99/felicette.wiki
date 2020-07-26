@@ -40,7 +40,7 @@ $ pip install numpy GDAL==<version-number>
  - Make desired changes
  - Format the code using [`black`](https://github.com/psf/black)
  - Push the updated code to your fork
- - Make a PR and ask any active contributor for a review
+ - Make a PR to `develop` branch, and ask any active contributor for a review.
 
 ## Bookkeeping
 * The product roadmap is documented at https://github.com/plant99/felicette/wiki/Product-Roadmap
