@@ -43,8 +43,9 @@ $ pip install numpy GDAL==<version-number>
  - Make a PR to `develop` branch, and ask any active contributor for a review.
 
 ## Bookkeeping
-* The product roadmap is documented at https://github.com/plant99/felicette/wiki/Product-Roadmap
-* Active issues being worked on are tracked at https://github.com/plant99/felicette/projects/1
+* The product roadmap is documented [here](https://github.com/plant99/felicette/wiki/Product-Roadmap)
+* If you want to work on a feature which isn't in `issues` section, feel free to raise one and assign to yourself before starting to work on it.
+* Active issues being worked on are tracked [here](https://github.com/plant99/felicette/projects/1), once you plan to work on one, please update here as well to track the status.
 * Until the next release, all the new changes go to `develop` branch.
 
 Humongous thanks, for considering to contribute to `felicette`!
